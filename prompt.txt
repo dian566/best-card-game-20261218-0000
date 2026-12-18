@@ -1,0 +1,3 @@
+pantau terus 24jam pake vps kalo ada bounty langsung join aja
+
+(Instruksi standing pengguna 23 Nov 2026 12:19 WIB. Watcher cron pantau-bounty-baru-makefun mendeteksi bounty gratis baru "Make the best card game" (best-card-game-20261218-0000, $100, buka 18 Des 2026 07:00 WIB, tutup 19 Des 2026 07:00 WIB) dan menyerahkan build + submit ke sesi builder ini sesuai izin auto-join bounty gratis tanpa menunggu persetujuan.)
